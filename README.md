@@ -14,11 +14,7 @@ The chart service first writes `EmployeeWorkHoursPieChart.svg`, then converts it
 
 ## Local development
 
-Run `dotnet run` from the repository root with the .NET 7 SDK. The report needs access to its configured time-entry source. Append this path to the address printed by ASP.NET Core.
-
-```text
-/Employees/GetEmployeeNameAndTotalHourse
-```
+Run `dotnet run` from the repository root with the .NET 7 SDK. The report needs access to its configured time-entry source. Append `/Employees/GetEmployeeNameAndTotalHourse` to the address printed by ASP.NET Core.
 
 The spelling of `Hourse` matches the controller action.
 
