@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 336" width="960" height="336" role="img" aria-labelledby="title desc">
+  <title id="title">Employee hours, illustrated with sample data</title>
+  <desc id="desc">Alex logged 180 hours, Robin logged 140 and Sam logged 80. Sam is below 100 hours. The total is 400 hours.</desc>
+  <rect width="960" height="336" rx="18" fill="#f3f6fa"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#142745">
+    <text x="38" y="52" font-size="26" font-weight="700">Employee hours</text>
+    <text x="921" y="50" text-anchor="end" font-size="17" fill="#526780">Illustrative data</text>
+    <path stroke="#cdd9e5" d="M38 76H922"/>
+    <g transform="translate(175,202) rotate(-90)" fill="none" stroke-width="39">
+      <circle r="84" stroke="#2366af" stroke-dasharray="235.5 540"/>
+      <circle r="84" stroke="#087d76" stroke-dasharray="182.7 540" transform="rotate(162)"/>
+      <circle r="84" stroke="#e19a29" stroke-dasharray="103.55 540" transform="rotate(288)"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="175" y="203" font-size="37" font-weight="700">400</text>
+      <text x="175" y="228" font-size="17" fill="#526780">total hours</text>
+    </g>
+    <g font-size="17" fill="#526780" font-weight="600">
+      <text x="371" y="116">Employee</text>
+      <text x="607" y="116" text-anchor="end">Hours</text>
+      <text x="730" y="116" text-anchor="end">Share</text>
+      <text x="801" y="116">Flag</text>
+    </g>
+    <path stroke="#d4dfe9" d="M341 133H922M341 185H922"/>
+    <rect x="340" y="237" width="582" height="55" rx="8" fill="#ffebc6"/>
+    <circle cx="355" cy="159" r="7" fill="#2366af"/>
+    <circle cx="355" cy="211" r="7" fill="#087d76"/>
+    <circle cx="355" cy="264" r="7" fill="#e19a29"/>
+    <g font-size="21">
+      <text x="371" y="166">Alex</text><text x="371" y="218">Robin</text><text x="371" y="271">Sam</text>
+      <g text-anchor="end" font-weight="600">
+        <text x="607" y="166">180</text><text x="607" y="218">140</text><text x="607" y="271">80</text>
+        <text x="730" y="166">45%</text><text x="730" y="218">35%</text><text x="730" y="271">20%</text>
+      </g>
+      <text x="801" y="166" fill="#526780">–</text>
+      <text x="801" y="218" fill="#526780">–</text>
+      <text x="801" y="270" font-size="18" font-weight="600" fill="#704207">Below 100</text>
+    </g>
+  </g>
+</svg>
